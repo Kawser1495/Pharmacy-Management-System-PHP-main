@@ -1,3 +1,5 @@
+
+// main page slider
 //tab in user.php
 
 function openTab(evt, tabName) {
